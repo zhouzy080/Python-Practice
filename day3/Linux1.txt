@@ -1,0 +1,12 @@
+1.1用户配置
+su 用户名 //切换用户
+(sudo) passwd 用户名 //配置密码
+exit //退出用户
+useradd 用户名 //添加用户
+useradd -m 用户名 -s /bin/bash //-m创建工作目录，-s指定脚本解释器（bash）
+cat /etc/passwd //查看系统有哪些用户
+userdel 用户名 //删除
+userdel -r 用户名//工作目录也删
+
+1.2目录及文件操作
+
